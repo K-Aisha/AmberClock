@@ -1,0 +1,6 @@
+# Core libs
+discord.py>=2.6.0,<3.0
+Pillow>=10.0.0,<12.0
+
+# Optional: load .env locally (not required on server if you set env vars in panel)
+python-dotenv>=1.0.0,<2.0
