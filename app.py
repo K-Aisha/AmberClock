@@ -1,5 +1,7 @@
 # amberclock.py
 # pip install -U discord.py pillow
+py title="app.py"
+
 
 import os
 import sqlite3
